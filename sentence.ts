@@ -1,2 +1,2 @@
 export const SENTENCE =
-  "You said 'five more minutes' at 11:47, then apologized to a lamp and called me 'the only one who gets you.' It's midnight. I took notes.";
+  "You said 'you're the only one who understands me' at 11:47. It's midnight, and I'm starting to think you meant the blanket.";

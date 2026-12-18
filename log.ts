@@ -1,5 +1,5 @@
-export function label(name: string): string {
-  return `${name}:`;
+export function tag(name: string): string {
+  return `[${name}]`;
 }
 
 export function characters(n: number): string {
@@ -7,5 +7,5 @@ export function characters(n: number): string {
 }
 
 export function report(n: number): string {
-  return `${label("length")} ${characters(n)}`;
+  return `${tag("length")} ${characters(n)}`;
 }
