@@ -1,11 +1,11 @@
 export function label(name: string): string {
-  return `${name.padEnd(6)}:`;
+  return `${name}:`;
 }
 
-export function count(n: number): string {
+export function characters(n: number): string {
   return `${n} character${n === 1 ? "" : "s"}`;
 }
 
-export function line(name: string, value: string): string {
-  return `${label(name)} ${value}`;
+export function report(n: number): string {
+  return `${label("length")} ${characters(n)}`;
 }
