@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 import { pathToFileURL } from "node:url";
 
-import { report } from "./log.ts";
+import { formatCount, formatPath, tag } from "./log.ts";
 import { SENTENCE } from "./sentence.ts";
 
 export function validate(text: string): void {
@@ -19,7 +19,8 @@ function main(): void {
   const out = process.env.MAKEFUN_OUTPUT ?? "/output/entry.txt";
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, SENTENCE, "utf8");
-  console.log(report(SENTENCE.length));
+  console.log(`${tag("length")} ${formatCount(SENTENCE.length)}`);
+  console.log(`${tag("output")} ${formatPath(out)}`);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
