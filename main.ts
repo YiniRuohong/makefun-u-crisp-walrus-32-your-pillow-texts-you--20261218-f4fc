@@ -18,7 +18,7 @@ function main(): void {
   const out = process.env.MAKEFUN_OUTPUT ?? "/output/entry.txt";
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, SENTENCE, "utf8");
-  console.log(`wrote ${SENTENCE.length} characters to ${out}`);
+  console.log(SENTENCE.length);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
